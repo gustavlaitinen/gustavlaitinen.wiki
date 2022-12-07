@@ -1,5 +1,5 @@
 Case
-// Test for current coordinate being on (All) member.
+
 When [Dim Date].[Hierarchy Fiscal Year Semester
 Quarter ].CurrentMember.Level Is
 [Dim Date].[Hierarchy Fiscal Year Semester Quarter].
@@ -48,4 +48,4 @@ Quarter]. CurrentMember
 ),
 [Measures].[Units Balance]
 )
-End//
+End
